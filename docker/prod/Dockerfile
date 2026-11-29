@@ -19,7 +19,7 @@ ARG PHP_EXTENSIONS="intl zip gd exif pcntl sockets bcmath redis pdo_pgsql"
 # ------------------------------------------------------------------------------
 # Base: PHP CLI with the extensions and Composer, shared by vendor and assets
 # ------------------------------------------------------------------------------
-FROM php:8.5-cli AS php
+FROM php:8.6-cli AS php
 
 ARG PHP_EXTENSIONS
 
