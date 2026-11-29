@@ -1,4 +1,4 @@
-FROM php:8.5-cli
+FROM php:8.6-cli
 
 COPY --from=mlocati/php-extension-installer:2 /usr/bin/install-php-extensions /usr/local/bin/
 
